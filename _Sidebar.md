@@ -6,5 +6,5 @@
 * **[Readme](https://github.com/kurczaczkowe-rzeczy/randomizator/blob/master/README.md)**
 
 ## Templates
-* **[Style template](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Styles_Template.md)**
-* **[Component template](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Components_Template.md)**
+* **[Style template](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Styles_Template)**
+* **[Component template](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Components_Template)**
