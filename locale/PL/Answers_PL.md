@@ -1,4 +1,4 @@
-![](https://tenor.com/57Je.gif)
+<img src="https://tenor.com/57Je.gif" alt="gif" />
 
 ## Akcje
 
