@@ -43,14 +43,14 @@ const setTags = () => ...
 
 ### filterArrayByTag
 
-
+Funkcja filtruje podaną tablicę przez dostarczoną listę tagów.
 ```js
 const filterArrayByTag = () => ...
 ```
 
 ### randomItem
 
-
+Funkcja losuje indeks, a później wyciąga element z tablicy o wylosowanym indeksie.
 ```js
 const randomItem = () => ...
 ```

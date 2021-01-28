@@ -9,9 +9,6 @@
 * **[Style template](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Styles_Template)**
 * **[Component template](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Components_Template)**
 
-## HOCs
-* **[CheckAuth](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/CheckAuth)**
-
 ## Hooks
 * **[useTimeout](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/UseTimeout)**
 
@@ -24,5 +21,4 @@
 * **[User](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/User)**
 
 ## Others
-* **[Constans](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Constans)**
-* **[Theme](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Constans)**
+* **[Theme](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Theme)**

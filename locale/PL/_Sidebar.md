@@ -9,20 +9,30 @@
 * **[Szablon stylów](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Styles_Template_PL)**
 * **[Szablon komponentów](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Components_Template_PL)**
 
-## Komponenty wyższego rzędu
-* **[CheckAuth](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/CheckAuth_PL)**
-
 ## Hooki
 * **[useTimeout](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/UseTimeout_PL)**
 
 ## Akcje i reduktory (store)
 * **[Answers](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Answers_PL)**
+  * [setAnswers](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Answers_PL#setAnswers)
 * **[Auth](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Auth_PL)**
+  * [signIn](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Auth_PL#signIn)
+  * [signOut](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Auth_PL#signOut)
 * **[Draw](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Draw_PL)**
+  * [clearDraw](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Draw_PL#clearDraw)
+  * [setDrawResult](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Draw_PL#setDrawResult)
+  * [addTag](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Draw_PL#addTag)
+  * [removeTag](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Draw_PL#removeTag)
+  * [setTags](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Draw_PL#setTags)
+  * [filterArrayByTag](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Draw_PL#filterArrayByTag)
+  * [randomItem](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Draw_PL#randomItem)
 * **[Form](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Form_PL)**
+  * [getFormName](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Form_PL#getFormName)
+  * [setFormName](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Form_PL#setFormName)
 * **[Forms](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Forms_PL)**
+  * [addForm](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Forms_PL#addForm)
 * **[User](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/User_PL)**
+  * [getFormName](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/User_PL#getFormName)
 
 ## Pozostałe
-* **[Constans](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Constans_PL)**
-* **[Theme](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Constans_PL)**
+* **[Theme](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Theme_PL)**
