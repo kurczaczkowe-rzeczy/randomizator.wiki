@@ -1,5 +1,5 @@
 ## Paleta kolorów (palette)
-
+<div style="background-color: #771e76; display: inline-block; width: 12px; height: 12px; border: 1px solid #24292e;"></div>
 * primary.main <div style="background-color: #771e76; display: inline-block; width: 12px; height: 12px; border: 1px solid #24292e;"></div>
 * primary.light <div style="background-color: #765076; display: inline-block; width: 12px; height: 12px; border: 1px solid #24292e;"></div>
 * backgroundLight <div style="background-color: #222; display: inline-block; width: 12px; height: 12px; border: 1px solid #24292e;"></div>
