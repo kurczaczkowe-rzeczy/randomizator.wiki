@@ -33,6 +33,3 @@
   * [addForm](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Forms_PL#addForm)
 * **[User](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/User_PL)**
   * [getFormName](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/User_PL#getFormName)
-
-## Pozostałe
-* **[Theme](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Theme_PL)**

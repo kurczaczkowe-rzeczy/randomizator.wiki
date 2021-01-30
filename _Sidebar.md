@@ -19,6 +19,3 @@
 * **[Form](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Form)**
 * **[Forms](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Forms)**
 * **[User](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/User)**
-
-## Others
-* **[Theme](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Theme)**
