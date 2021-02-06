@@ -5,7 +5,7 @@
 ```
 <typ>(zakres)[!]: wiadomość
 ```
-* typ — oznacza jakiej wagi zmiany wprowadzamy do repozytorium. [Tutaj](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Commits_Convention_PL)
+* typ — oznacza jakiej wagi zmiany wprowadzamy do repozytorium. [Tutaj](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Commits_Convention_PL#używane-typy-zatwierdzania-zmian)
   zostały opisane używane typy zmian.
 * zakres — oznacza strefę, w której wprowadzamy zmiany. Wprowadzamy tutaj np. nawę komponentu, ekranu, 
   strony, w której wprowadzane są zmiany. Wprowadzanie zakresu jest opcjonalne.
