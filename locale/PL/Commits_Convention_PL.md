@@ -1,22 +1,32 @@
-> Znajdziesz na tej stronie informacje o tym, jak nazywamy wprowadzone zmiany. Używamy do tego [Conventional Commits](https://www.conventionalcommits.org).
+> Na tej stronie znajdziesz informacje o tym, jak nazywamy wprowadzone zmiany. Używamy do tego [Conventional Commits](https://www.conventionalcommits.org)
+> i odsyłamy na ich stronę, w celu zagłębienia się. To jest tylko nasza skrytka, której używamy w ramach szybkiego przypomnienia.
 
 ## Jak tworzyć commity w konwencji _"Conventional Commits"_
 
 ```
-<typ>(zakres)[!]: wiadomość
+<typ>(<zakres>)<!>: #<numerZadania> - wiadomość
 ```
 * typ — oznacza jakiej wagi zmiany wprowadzamy do repozytorium. [Tutaj](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Commits_Convention_PL#używane-typy-zatwierdzania-zmian)
-  zostały opisane używane typy zmian.
 * zakres — oznacza strefę, w której wprowadzamy zmiany. Wprowadzamy tutaj np. nawę komponentu, ekranu, 
   strony, w której wprowadzane są zmiany. Wprowadzanie zakresu jest opcjonalne.
 * ! — oznacza, że zmiany są bardzo znaczące i mogą być niekompatybilne z poprzednią wersją.
+* numerZadania — numer issue, w ramach którego zostały wprowadzone zmainy.
 * wiadomość — mówi innym współtwórcom, co zostało wdrożone w zmianach.
 
-### Przykład
+### Przykłady
 Dodamy nowy komponent ze wpisem do storybook'a, który dodatkowo będzie posiadał zmiany niekompatybilne
-z poprzednią wersją.
+z poprzednią wersją:
 ```
-feat(NewComponent)!: add component with stories
+feat(NewComponent)!: #12 - add component with stories
+```
+
+Gdy dodajemy w wielu miejscach zmiany, wtedy nasz przykładowy commit będzie wyglądał następująco:
+```
+fix(AwesomeComponent, OtherComponent): #34 - remove buttons
+```
+Jeśli zmiany występują w wielu miejscach, ale na jednym ekranie to wtedy zapisujemy tak:
+```
+feat(AwesomeScreen): #108 - add dropdown menu
 ```
 
 ## Używane typy zatwierdzania zmian
