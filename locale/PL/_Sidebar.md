@@ -4,6 +4,7 @@
 ## Przydatne linki
 * **[Najnowsze zmiany](https://github.com/kurczaczkowe-rzeczy/randomizator/blob/master/CHANGELOG_PL.md)**
 * **[Przeczytaj to](https://github.com/kurczaczkowe-rzeczy/randomizator/blob/master/README_PL.md)**
+* **[Popełnianie zmian ;) alias Commitowanie](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Commits_Convention_PL)**
 
 ## Szablony
 * **[Szablon stylów](https://github.com/kurczaczkowe-rzeczy/randomizator/wiki/Styles_Template_PL)**
