@@ -1,8 +1,10 @@
 ## Imports order in js files
 ```jsx
 // Third-party libraries imports
-import React from 'react';
-import PropTypes from 'prop-types';
+import { ... } from 'react';
+import { ... } from 'prop-types';
+import { ... } from 'react-redux';
+import { ... } from 'react-router';
 
 // Utils imports
 import util from 'utils/*';
@@ -11,6 +13,8 @@ import store from 'store/*';
 import hoc from 'hocs/*';
 import config from 'config/*';
 import misc from 'miscs/*';
+import asset from 'assets/*';
+import types from 'types/*';
 import constants from 'constants';
 
 // Own containers, pages and components imports

@@ -1,8 +1,10 @@
-## Kolejność importów w plikach js
+## Kolejność importów w plikach js/ts
 ```jsx
 // Importy zewnętrznych bibliotek
-import React from 'react';
-import PropTypes from 'prop-types';
+import { ... } from 'react';
+import { ... } from 'prop-types';
+import { ... } from 'react-redux';
+import { ... } from 'react-router';
 
 // Importy funkcji pomocniczych
 import util from 'utils/*';
@@ -11,6 +13,8 @@ import store from 'store/*';
 import hoc from 'hocs/*';
 import config from 'config/*';
 import misc from 'miscs/*';
+import asset from 'assets/*';
+import types from 'types/*';
 import constants from 'constants';
 
 // Importy własnych komponentów i kontenerów
